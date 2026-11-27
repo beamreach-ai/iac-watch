@@ -1,0 +1,10 @@
+title: IaC Watch
+description: Terraform, OpenTofu, provider, Pulumi, CDK and Bicep releases: breaking changes and how to upgrade.
+url: https://beamreach-ai.github.io
+baseurl: /iac-watch
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
