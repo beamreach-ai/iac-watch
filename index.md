@@ -9,7 +9,7 @@ Notable releases of Terraform, OpenTofu, the AWS, Azure and Google providers, Pu
 
 | Published | Release | Tool | Full guide |
 | --- | --- | --- | --- |
-| | The first cards are being written. | | |
+| 27 November 2026 | [Bicep 0.49](https://beamreach-ai.github.io/iac-watch/bicep-0-49-upgrade-guide/) | Bicep | [beamreach.ai](https://beamreach.ai/docs/bicep-0-49-upgrade-guide.html) |
 
 *Drafted with AI assistance; every breaking change and command checked by a second agent against the changelog and docs.*
 
